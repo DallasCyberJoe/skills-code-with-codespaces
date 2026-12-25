@@ -2,6 +2,28 @@
 
 _Develop your project with a pre-configured development environment using Codespaces!_
 
+## Learn C#
+
+Use this repository to practice C# alongside [Head First C#](https://learning.oreilly.com/library/view/head-first-c/9781491976692/). Access to the book may require an O'Reilly account or subscription.
+
+Open the repository in a codespace or locally with the [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) installed. In the terminal, run:
+
+```sh
+dotnet --version
+dotnet run --project src/CSharpLearning
+```
+
+The starter prints `Hello, World!`. Edit `src/CSharpLearning/Program.cs` and run the same command again to see your changes. To check that the project builds without running it, use `dotnet build src/CSharpLearning`.
+
+As you read, try these exercises in the starter:
+
+1. Change the greeting and store a name in a variable.
+2. Read a name with `Console.ReadLine()` and use a conditional to handle an empty response.
+3. Use a loop to print a countdown, then move it into a method.
+4. Create a class with properties and make an instance of it.
+
+Keep experimenting with the concepts from the book; the original Codespaces exercise below remains available too.
+
 ## Welcome
 
 GitHub Codespaces is a development environment that is hosted in the cloud.
